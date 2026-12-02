@@ -18,7 +18,7 @@
 ## 🔭 What I'm Up To
 
 - 🌱 Deepening my knowledge of **Data Structures & Algorithms**
-- 🤝 Contributing to **[Invoke AI](https://github.com/invoke-ai/InvokeAI)** — Creative engine for AI image generation
+- 🤝 Core team on **[Invoke AI](https://github.com/invoke-ai/InvokeAI)** — Creative engine for AI image generation
 - 🛠️ Building [**FoxTrail**](https://usefoxtrail.com) — Local aggregator and API for events across the Flathead Valley
 - 💼 Growing [**Aether Fox Studio**](https://aetherfox.studio) — Web design & digital consulting
 
